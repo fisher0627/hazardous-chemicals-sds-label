@@ -1,0 +1,10 @@
+{
+  "release_status": "release",
+  "product": {"chinese_name": "结构测试样品", "english_name": "Structural Test Sample", "kind": "substance", "cas": "64-17-5", "package_spec": "测试规格"},
+  "supplier": {"name": "测试主体", "address": "测试地址", "phone": "010-00000000", "emergency_phone": "010-00000001"},
+  "classification": {"categories": ["测试分类"], "pictograms": ["GHS02"], "signal_word": "危险", "hazard_statements": ["测试短语"], "precautionary_statements": ["测试短语"], "basis": ["测试依据"]},
+  "sds": {"number": "TEST-001", "version": "1.0", "revision_date": "2026-07-20", "change_summary": "初版", "sections": {"1": "complete", "2": "complete", "3": "complete", "4": "complete", "5": "complete", "6": "complete", "7": "complete", "8": "complete", "9": "complete", "10": "complete", "11": "complete", "12": "complete", "13": "complete", "14": "complete", "15": "complete", "16": "complete"}},
+  "label": {"template": "稳定网格模板-v2", "actual_size_pdf": "test.pdf", "package_spec": "测试规格"},
+  "review": {"classification_reviewer": "测试复核人", "release_approver": "测试批准人"},
+  "sources": [{"field": "fixture", "source": "测试夹具，不得用于产品发布", "date": "2026-07-20", "status": "confirmed"}]
+}

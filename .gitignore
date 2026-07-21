@@ -1,0 +1,23 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# macOS and editor metadata
+.DS_Store
+.vscode/
+
+# Customer and release artifacts: keep only synthetic fixtures in version control.
+product_safety_record.json
+*.pdf
+!assets/**/*.pdf
+output/
+deliverables/
+
+# Legacy templates remain available locally for backward compatibility, but
+# contain third-party author metadata and are intentionally not public assets.
+assets/templates/化学品安全标签-模板.docx
+assets/templates/化学品安全技术说明书-模板(3).docx
+
+# Do not commit potentially sensitive source material.
+input/
+customer-data/

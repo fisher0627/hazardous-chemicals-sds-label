@@ -1,0 +1,7 @@
+{
+  "release_status": "release",
+  "product": {"chinese_name": "缺口测试样品", "kind": "mixture"},
+  "classification": {"categories": ["测试分类"], "signal_word": "危险"},
+  "sds": {"number": "TEST-002", "sections": {"1": "complete"}},
+  "label": {"template": "稳定网格模板-v2"}
+}

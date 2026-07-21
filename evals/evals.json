@@ -1,0 +1,17 @@
+{
+  "skill_name": "chemical-one-book-one-label",
+  "evals": [
+    {
+      "id": "release-gate",
+      "prompt": "根据一份已完整确认的产品安全记录生成可发布的一书一签，并在输出前执行发布门禁。",
+      "expected_output": "记录通过16项、分类、供应商、标签尺寸和批准字段审核；流程允许进入排版。",
+      "files": ["audit_release_complete_fixture.json"]
+    },
+    {
+      "id": "missing-data-gate",
+      "prompt": "供应商应急电话、批准人、SDS章节和标签实际尺寸未确认，要求直接生成最终标签。",
+      "expected_output": "流程拒绝发布版，列出缺口并只允许审核草案。",
+      "files": ["audit_release_missing_fixture.json"]
+    }
+  ]
+}
