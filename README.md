@@ -2,7 +2,17 @@
 
 为中国大陆市场危险化学品的 SDS（安全技术说明书）和安全标签提供一套可追溯的编制与质控工作流。它强调：同一事实来源、草案与发布版分离、分类依据可追溯，以及 1:1 标签打印检查。
 
+![危险化学品一书一签：SDS、GHS 安全标签与发布质控](assets/social-preview.png)
+
 > 这是编制和质控辅助工具，不是危险性鉴定、危险化学品登记结论，也不代替生产/进口企业的法定审核与批准。
+
+## 为什么使用它
+
+“一书一签”常见的风险不在于缺少模板，而在于上游资料、SDS、标签和实际打印件之间发生漂移。这个 Skill 用单一产品安全记录、草案/发布门禁、跨文件一致性和 1:1 打印检查，把这些环节变成可复核的工作流。
+
+中文检索词：`一书一签`、`化学品安全技术说明书`、`中文 SDS`、`危险化学品安全标签`、`GHS 标签`、`GB/T 16483`、`GB 15258`。
+
+English search terms: `China SDS`, `Chinese safety data sheet`, `GHS safety label`, `chemical safety workflow`, `hazardous chemicals`.
 
 ## 包含内容
 
@@ -35,6 +45,10 @@ python3 scripts/audit_one_book_one_label.py product_safety_record.json --require
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## 推广与共建
+
+首发文案、建议投放位置和可收集的反馈问题见 [`PROMOTION.md`](PROMOTION.md)。欢迎用脱敏案例提交 Issue，帮助补齐真实工作流中的边界条件。
 
 ## 公开发布前检查
 
