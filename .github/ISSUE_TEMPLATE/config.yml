@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用讨论与经验交流
+    url: https://github.com/fisher0627/hazardous-chemicals-sds-label/discussions
+    about: 适合提问、分享脱敏经验或讨论工作流；可复现的问题请使用下方模板。

@@ -1,0 +1,48 @@
+name: 规则建议
+description: 建议新增或调整审计规则、数据字段或发布门禁
+title: "[规则建议] "
+labels: ["rule-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本项目提供工作流与基础门禁，不替代法规咨询或最终合规结论。请提供可公开核验的依据，避免粘贴受限或敏感材料。
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 建议影响的位置
+      options:
+        - product_safety_record 数据字段
+        - 审计脚本
+        - SDS 16 部分内容
+        - GHS 安全标签
+        - 发布前检查清单
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的实际问题
+      description: 描述目前为什么会漏检、误报或返工。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议的规则或行为
+      description: 请尽量说明触发条件、期望结果和边界情况。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公开依据或参考链接
+      description: 如涉及法规、标准或官方材料，请附稳定公开链接并说明适用范围。
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 确认
+      options:
+        - label: 我理解该建议需要经维护者复核后才会进入发布规则。
+          required: true

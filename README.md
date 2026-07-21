@@ -48,7 +48,7 @@ python3 -m unittest discover -s tests -v
 
 ## 推广与共建
 
-首发文案、建议投放位置和可收集的反馈问题见 [`PROMOTION.md`](PROMOTION.md)。欢迎用脱敏案例提交 Issue，帮助补齐真实工作流中的边界条件。
+首发文案、建议投放位置和可收集的反馈问题见 [`PROMOTION.md`](PROMOTION.md)。一般交流请前往 [GitHub Discussions](https://github.com/fisher0627/hazardous-chemicals-sds-label/discussions)；可复现的问题、规则建议和脱敏案例请求请使用 Issue 模板，帮助补齐真实工作流中的边界条件。
 
 ## 公开发布前检查
 
