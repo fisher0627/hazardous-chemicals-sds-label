@@ -46,6 +46,10 @@ python3 scripts/audit_one_book_one_label.py product_safety_record.json --require
 python3 -m unittest discover -s tests -v
 ```
 
+## 推广与共建
+
+首发文案、建议投放位置和可收集的反馈问题见 [`PROMOTION.md`](PROMOTION.md)。欢迎用脱敏案例提交 Issue，帮助补齐真实工作流中的边界条件。
+
 ## 公开发布前检查
 
 1. 确认所有 DOCX 模板的作者、公司、修订记录、隐藏文本、Logo、电话和地址均已脱敏。
