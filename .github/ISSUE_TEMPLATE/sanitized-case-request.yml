@@ -1,0 +1,43 @@
+name: 脱敏案例请求
+description: 请求新增一个可公开、完全虚构或充分脱敏的工作流测试案例
+title: "[案例请求] "
+labels: ["case-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只接受虚构或充分脱敏的场景描述。不要提交真实配方、客户名称、产品批次、成品 SDS/标签、检测报告、电话或地址。
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: 场景类型
+      options:
+        - 新产品首次编制
+        - SDS 或标签版本更新
+        - 上游资料变更后的再核验
+        - 发布前交叉检查
+        - 标签打印与实物核验
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: 希望覆盖的情形
+      description: 请描述通用流程、容易遗漏的字段或需要验证的结果，不要贴真实业务数据。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 这个案例应验证什么
+      placeholder: 例如：当来源状态过期时，发布门禁应阻止生成发布版。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 数据确认
+      options:
+        - label: 我确认以上内容不包含真实或可识别的化学品业务数据。
+          required: true

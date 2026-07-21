@@ -1,0 +1,54 @@
+name: 问题反馈
+description: 报告 Skill、审计脚本、模板或文档中的可复现问题
+title: "[问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请勿上传真实配方、客户资料、成品 SDS/标签、检测报告、电话或地址；请使用虚构或已充分脱敏的数据。
+  - type: input
+    id: version
+    attributes:
+      label: 使用的版本或提交
+      description: 例如 v0.1.0，或仓库提交号。
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题位置
+      options:
+        - SKILL 工作流
+        - 发布审计脚本
+        - SDS 模板或清单
+        - 安全标签模板或打印检查
+        - 文档或示例
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最小复现步骤
+      description: 请给出不含敏感信息的输入、命令和实际结果。
+      placeholder: |
+        1. 使用虚构记录……
+        2. 运行……
+        3. 看到……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果与实际结果
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 数据确认
+      options:
+        - label: 我确认本 Issue 不包含真实配方、客户资料或其他敏感信息。
+          required: true
