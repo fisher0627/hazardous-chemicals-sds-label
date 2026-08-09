@@ -19,7 +19,7 @@ English search terms: `China SDS`, `Chinese safety data sheet`, `GHS safety labe
 - `SKILL.md`：面向 AI 的完整工作流与发布门禁。
 - `references/`：中国合规基线、SDS 16 部分清单、标签打印检查与数据记录结构。
 - `assets/templates/production_v2/`：可公开发布的稳定网格 SDS 与安全标签模板。旧模板仅为本地兼容保留，因含第三方作者元数据而被 Git 忽略。
-- `scripts/audit_one_book_one_label.py`：发布前数据门禁。
+- `scripts/audit_one_book_one_label.py`：发布前数据、成品、尺寸和内容门禁。
 - `evals/`：完全虚构的正反例测试数据。
 
 ## 安装与使用
@@ -30,13 +30,7 @@ English search terms: `China SDS`, `Chinese safety data sheet`, `GHS safety labe
 python3 scripts/audit_one_book_one_label.py product_safety_record.json
 ```
 
-在交付目录中确认标签 1:1 PDF 已经输出时：
-
-```bash
-python3 scripts/audit_one_book_one_label.py product_safety_record.json --require-artifacts
-```
-
-审计通过只表示记录满足本仓库定义的最低门禁；仍须完成分类复核、跨文件一致性、版式渲染和实际打印检查。
+发布版会强制核验 SDS/标签的 DOCX、PDF 四份本地文件、哈希、DOCX 关键内容和标签 1:1 PDF 尺寸；审计通过仍须完成分类复核、最终 PDF 内容核对、版式渲染和实际打印检查。
 
 ## 开发与验证
 
