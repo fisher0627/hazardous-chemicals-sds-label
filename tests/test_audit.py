@@ -1,5 +1,6 @@
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -14,12 +15,13 @@ SCRIPT = ROOT / "scripts" / "audit_one_book_one_label.py"
 EVALS = ROOT / "evals"
 
 
-def run_audit(record):
+def run_audit(record, env=None):
     return subprocess.run(
         [sys.executable, str(SCRIPT), str(record), "--json"],
         capture_output=True,
         text=True,
         check=False,
+        env={**os.environ, **(env or {})},
     )
 
 
@@ -102,6 +104,12 @@ class AuditTests(unittest.TestCase):
     def test_complete_fixture_passes(self):
         _, record_path, _ = self.release_record()
         result = run_audit(record_path)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue(json.loads(result.stdout)["passed"])
+
+    def test_complete_fixture_passes_without_pdfinfo(self):
+        _, record_path, _ = self.release_record()
+        result = run_audit(record_path, env={"PATH": ""})
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertTrue(json.loads(result.stdout)["passed"])
 

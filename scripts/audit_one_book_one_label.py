@@ -35,7 +35,7 @@ def get(record, *keys):
 PLACEHOLDER_RE = re.compile(r"\[\s*(?:待确认|地址|电话|24小时可用号码|.*?待补).*?\]|待确认|待补|TBD", re.I)
 CAS_RE = re.compile(r"^(\d{2,7})-(\d{2})-(\d)$")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$", re.I)
-PDF_PAGE_RE = re.compile(r"/Type\s*/Page(?!s)\b")
+PDF_PAGE_RE = re.compile(rb"/Type\s*/Page(?!s)\b")
 PDF_MEDIABOX_RE = re.compile(
     rb"/MediaBox\s*\[\s*([-+]?\d+(?:\.\d+)?)\s+([-+]?\d+(?:\.\d+)?)\s+([-+]?\d+(?:\.\d+)?)\s+([-+]?\d+(?:\.\d+)?)\s*\]"
 )
